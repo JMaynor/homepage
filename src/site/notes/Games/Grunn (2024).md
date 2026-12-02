@@ -7,7 +7,7 @@
 
 # Summary
 
-Grunn is a gardening simulator with some horror, released in 2024. It was developed by Tom van den Boogaart and published by Sokpop Collective. (They are prolific, their wiki page is somethin'...) In Grunn, you play as someone who has come to a Dutch village to do some gardening, but wouldn't ya know it, this play has dark mysteries.
+Grunn is a gardening simulator with some horror, released in 2024. It was developed by Tom van den Boogaart and published by Sokpop Collective. (They are prolific, their wiki page is somethin'...) In Grunn, you play as someone who has come to a Dutch village to do some gardening, but wouldn't ya know it, this place has dark mysteries.
 
 I heard about this one from Watch Out For Fireballs earlier this year and have had it on my list to play since. Seems intriguing. We enjoy a cutesy spooky in this household.
 

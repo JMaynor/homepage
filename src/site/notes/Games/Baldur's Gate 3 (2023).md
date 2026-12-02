@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/games/baldur-s-gate-3-2023/","tags":["games","streamed"],"created":"2025-03-20","updated":"2025-10-01","dg-note-properties":{"aliases":["Baldur's Gate 3"],"date created":"2025-03-20","date finished":null,"date modified":"2025-10-01","date started":"2025-06-03","played":false,"tags":["games","streamed"]}}
+{"dg-publish":true,"permalink":"/games/baldur-s-gate-3-2023/","tags":["games","streamed"],"created":"2025-03-20","updated":"2026-12-01","dg-note-properties":{"aliases":["Baldur's Gate 3"],"date created":"2025-03-20","date finished":"2026-12-01","date modified":"2026-12-01","date started":"2025-06-03","tags":["games","streamed"]}}
 ---
 
 
@@ -29,6 +29,16 @@ And I have to say, this game is too fucking long. Even if you were not doing any
 
 ## Act 3
 
-()
+This game is too fucking long. It became a detestable albatross around our necks. A near-constant companion from the crib to the grave. The thought that would rise unbidden over and over, "Why are we still playing this fucking game? Why is it not yet over?" Tyler and I started playing Baldur's Gate 3 on (). We finished it on (). A portion of that was a long break, but even with every stream laid end-to-end this game is too long. It just disgusts me, it's vile. We fucking played the entire Kingdom Hearts saga in the same time it took to complete this one fucking execrable piece of shit. I could've replayed the Half-Life games like 3 times over.
+
+So firstly, I hate DnD. IRL and in-game. Its systems are a waste of my time and they get in between me and enjoyment. I hate doing battles, do not find them fun at all. I cannot stand it. Any minute I am dealing with that lowest common tabletop denominator is a minute I could have been scratching my ass, picking lint from my navel. Just escaping samsara in general. The thing that really grinds my gears is, by the time act 3 rolls around, our characters are level eleventy-billion-whatever right? So why *in the fuck* does every little insipid goddamn fight have to be set up in such a way that it's perfectly engineered and balanced for us at that moment in time? A fight that you've gotta fully engage with. Why are we not, at this point in the game, allowed to just step on some of these meaningless cockroaches and waltz our way past problems? Where is the victory lap? The super-charged gravity gun. Why are random shitheel mercs and skelebones miraculously the exact same level as us? What fucking adventure did those cocksuckers go on? What in the Elder Scrolls Oblivion is happening here?
+
+These other two villains suffered immensely by not being played by JK Simmons. I think the devs probably should have just thrown away the voice acting that they got for those two and brought Simmons back in to ADR all of their lines. Would've mightily improved my thoughts on each. Crab lady is an embarrassing bore-fest. There is nothing interesting going on there. We worship the god of murder. We like murder. Murder is cool. Blood, blood, blood! Don't *ever* speak to me or my son again...you fucking embarrassing bird bitch. Boretash has anime hair and I cannot take him seriously. I do not understand how that design got past anyone. Why is he taking over the city and not starting a K-pop boy band?
+
+My general complaints from previous chapters remained. Unfortunate. Multiplayer is still an afterthought that *works*, but throws constant weirdness at you. Hate. I think I genuinely would have rather been in a situation where Tyler as the host was the protagonist and I was not. All the conversations go through him and the only power I have is the little thing where you can chime in and vote for which dialogue option you want. Still awkward? Sure. But maybe then we could have you know...seen each other in cutscenes? Being in a quantum superposition with Tyler and having to go back-and-forth in conversations just sucked. My ego is not so large that I wouldn't have been perfectly fine just taking the backseat position. I would have been so ok just being his underling.
+
+I still want to chemically castrate most of the characters in the game. They are horny in a way that I find deeply embarrassing. We just keep finding a way to go back to it. Does not feel natural or real. My eyes nearly rolled out of my head when squid batman asked if I wanted to put my cock in his cloaca. Where are the dipshit conservatives that could come in and put a stop to this? They fully said that *Mass Effect* was pornographic...hilarious.
 
 # Links
+
+https://www.youtube.com/playlist?list=PL0UgLs1BOgQOWLv1xzLiNQWDMkQYzPg1r
