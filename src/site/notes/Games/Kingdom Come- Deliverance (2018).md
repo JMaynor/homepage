@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/games/kingdom-come-deliverance-2018/","tags":["games","LP"],"created":"2026-01-14","updated":"2026-11-19","dg-note-properties":{"aliases":["Kingdom Come: Deliverance"],"date created":"2026-01-14","date finished":null,"date modified":"2026-11-19","date started":"2026-10-04","tags":["games","LP"]}}
+{"dg-publish":true,"permalink":"/games/kingdom-come-deliverance-2018/","tags":["games","LP"],"created":"2026-01-14","updated":"2026-12-14","dg-note-properties":{"aliases":["Kingdom Come: Deliverance"],"date created":"2026-01-14","date finished":null,"date modified":"2026-12-14","date started":"2026-10-04","tags":["games","LP"]}}
 ---
 
 
@@ -18,3 +18,5 @@ Takes place in 1403.
 Will review once completed.
 
 # Links
+
+Playlist: https://www.youtube.com/watch?v=YWk6HEMeLcs&list=PLAp02xx8YR6A
