@@ -11,7 +11,7 @@ Kingdom Come: Deliverance (that feels like it should be illegal. Can you put a c
 
 Don't know too much about this one. Sam requested it. Saw him playing a bit of it on stream once and it recalled Oblivion, which I do like.
 
-Takes place in 1403.
+Takes place in @[1403].
 
 # Review
 

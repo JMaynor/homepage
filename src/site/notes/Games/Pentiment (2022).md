@@ -11,7 +11,7 @@ Pentiment is a highly stylized narrative driven adventure RPG developed by Obsid
 
 Gorgeous game and as a fan of Obsidian's style of storytelling, I think this has quite the potential to it. The Steam description read off like a list of things that I'm interested in which is always an excellent sign.
 
-Takes place from 1518-1543.
+Takes place from @[1518-1543].
 
 # Review
 
